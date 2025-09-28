@@ -1,0 +1,109 @@
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--background-primary);
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
+}
+
+section{
+    width: 100%; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+}
+
+.secao-primaria{
+    width: 38.435rem;
+    justify-content: start;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 2.75rem;
+}
+
+a{
+    text-decoration: none;
+    font: var(--link);
+    color: var(--color-brand);
+}
+
+h1{
+    font: var(--title);
+    color: var(--content-primary);
+}
+
+.add-item{
+    width: 28.125rem;
+    padding: 1.125rem 0.688rem;
+    border-radius: 0.75rem;
+    font: var(--label);
+    color: var(--content-primary);
+    border: solid 2px;
+    border-color: var(--content-tertiary);
+}
+
+.adicionado{
+    width: 10rem;
+    background-color: var(--color-brand);
+    padding: 1.125rem 0.688rem;
+    font: var(--label);
+    color: var(--always-white);
+    border: none;
+    border-radius: 0.75rem;
+    cursor: pointer;
+}
+
+.list-item{
+    margin-top: 2.5rem;
+    width: 38.435rem;
+    display: flex;
+    background-color: var(--background-secondary);
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.75rem;
+    align-items: center;
+    font: var(--paragraph);
+    color: var(--content-secondary);
+}
+
+.item-details{
+    width: 95%;
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+}
+
+.delete-button {
+    background: none; 
+    border: none;    
+    padding: 0;       
+    cursor: pointer;  
+}
+
+.item-details input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none; 
+    width: 1rem;  
+    height: 1rem; 
+    border: 2px solid var(--content-tertiary); 
+    border-radius: 50%; 
+    cursor: pointer;
+    vertical-align: middle; 
+}
+
+.item-details input[type="checkbox"]:checked {
+    background-color: var(--color-brand);
+    border-color: var(--color-brand);
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
